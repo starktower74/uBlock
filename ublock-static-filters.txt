@@ -240,7 +240,7 @@ chatgpt.com##a[href="https://help.openai.com"]
 ! Disclaimer bottom
 chatgpt.com##[data-privacy-positioner]
 
-! Increase textbox bottom padding 
+! Increase textbox bottom padding
 chatgpt.com##[data-composer-dock]:style(padding-bottom: 10px !important;)
 
 ! JS
@@ -1270,4 +1270,3 @@ timee.io##button:has-text("Sign in")
 timee.io##footer
 
 !========================================================================!
-
