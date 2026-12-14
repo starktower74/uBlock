@@ -96,6 +96,8 @@ reddit.com * 3p-frame noop
 reddit.com * 3p-script noop
 reelgood.com * 3p-script noop
 reporterlive.com * 3p-script noop
+reuters.com * 3p-frame noop
+reuters.com * 3p-script noop
 spotify.com * 3p-frame noop
 spotify.com * 3p-script noop
 steampowered.com * 3p-script noop
