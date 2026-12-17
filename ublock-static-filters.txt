@@ -151,6 +151,8 @@ www.youtube.com##yt-button-view-model:has(> button-view-model > button[aria-labe
 
 ! Download button
 
+! Set captions background opacity to 50%
+youtube.com##.ytp-caption-segment:style(background: rgba(8, 8, 8, 0.5) !important;)
 
 ! Experiencing interruptions popup
 www.youtube.com##.paper-toast-open.yt-notification-action-renderer.toast-button
@@ -159,8 +161,8 @@ www.youtube.com##snackbar-container
 ! Information panel
 www.youtube.com###clarify-box
 
-! Set captions background opacity to 50%
-youtube.com##.ytp-caption-segment:style(background: rgba(8, 8, 8, 0.5) !important;)
+! Shopping links shelf
+www.youtube.com##.ytShoppingTimelyShelfContentViewModelPlayerHost
 
 ! https://music.youtube.com
 
